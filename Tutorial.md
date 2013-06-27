@@ -33,7 +33,7 @@ You may send HTTP requests (along with parameter values) using any of GET, POST 
 
 ## Manage collections
 
-<table style="width: 100%; font-family: monospace;">
+<table style="font-family: monospace;">
   <tr>
     <th></th>
     <th>Parameters</th>
@@ -82,7 +82,7 @@ You may send HTTP requests (along with parameter values) using any of GET, POST 
 
 ## Manage documents
 
-<table style="width: 100%; font-family: monospace;">
+<table style="font-family: monospace;">
   <tr>
     <th></th>
     <th>Parameters (BEFORE encoding)</th>
@@ -97,13 +97,13 @@ You may send HTTP requests (along with parameter values) using any of GET, POST 
   </tr>
   <tr>
     <td>Read a document</td>
-    <td>col=Feeds<br />id=1</td>
+    <td>col=Feeds<br />id=0</td>
     <td>/get</td>
     <td>{"a": 1, "b": 2}</td>
   </tr>
   <tr>
     <td>Update a document</td>
-    <td>col=Feeds<br />id=1<br />doc={"a": 2, "b": 2}</td>
+    <td>col=Feeds<br />id=0<br />doc={"a": 2, "b": 2}</td>
     <td>/update</td>
     <td>0 (updated document ID)</td>
   </tr>
@@ -121,7 +121,7 @@ Index helps speeding up lookup queries, but adds a small cost to insert/update/d
 
 For example, if you index path "a,b,c", it will help queries finding documents like `{"a": {"b": {"c": 1}}}`.
 
-<table style="width: 100%; font-family: monospace;">
+<table style="font-family: monospace;">
   <tr>
     <th></th>
     <th>Parameters</th>
@@ -152,7 +152,7 @@ For example, if you index path "a,b,c", it will help queries finding documents l
 
 Query is a JSON structure of __nested__ array and objects. tiedot supports some very basic query operations, however powerful queries can be built by combining different operations:
 
-<table style="width: 100%; font-family: monospace;">
+<table style="font-family: monospace;">
   <tr>
     <th>Operation</th>
     <th>Usage &amp; Example</th>
@@ -183,7 +183,7 @@ Those set operations (union, intersect and complement) operate on a number of su
 
 The following endpoints support query operations:
 
-<table style="width: 100%; font-family: monospace;">
+<table style="font-family: monospace;">
   <tr>
     <th></th>
     <th>Parameters</th>
