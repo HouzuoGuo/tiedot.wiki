@@ -6,14 +6,14 @@ For maximum performance and scalability, tiedot only synchronizes IO operations 
 
 There are only 4 operations which incur read lock:
 
-- Read document (__without__ JSON parsing)
-- Scan collection (__without__ JSON parsing)
+- Read document ( __without__ JSON parsing)
+- Scan collection ( __without__ JSON parsing)
 - Scan hash table (all entries)
 - Scan hash table (by hash key)
 
 And only 5 operations incur write lock:
 
-- Insert/update/delete document (__without__ JSON parsing)
+- Insert/update/delete document ( __without__ JSON parsing)
 - Put/remove hash entry
 
 Nothing else locks!
@@ -36,7 +36,7 @@ The HTTP service:
 - Listens on all network interfaces
 - Listens on the port specified by user via CLI parameter
 - Unconditionally processes all incoming requests
-- Scalability is limited by `GOMAXPROCS`
+- Scalability is affected by `GOMAXPROCS`
 
 See "HTTP API Reference" for documentation HTTP service usage.
 
