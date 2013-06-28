@@ -87,8 +87,8 @@ Version History
 <tr>
   <td>Alpha</td>
   <td>alpha</td>
-  <td>2013-07-01</td>
-  <td>Initial release</td>
+  <td>2013-06-28</td>
+  <td>First release</td>
 </tr>
 </table>
 
