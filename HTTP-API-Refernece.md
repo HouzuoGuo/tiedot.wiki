@@ -20,7 +20,7 @@ Server responds HTTP status 400 in any of these situations:
 
 HTTP status 500 indicates a severe server error (usually comes with log messages).
 
-To help with diagnostics, any HTTP 4xx/5xx response will include error message text (__not__ JSON formatted).
+To help with diagnostics, any HTTP 4xx/5xx response will include error message text (message text __not__ formatted in JSON).
 
 ## Collection management endpoints
 
