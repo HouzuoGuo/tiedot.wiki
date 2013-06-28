@@ -84,13 +84,13 @@ All the endpoints below are __Asynchronized__.
   </tr>
   <tr>
     <td>Query document IDs</td>
-    <td>/query</td>
+    <td>/queryID</td>
     <td>col=(collection name)<br/>q=(query in JSON)</td>
     <td>HTTP 200<br/>(document ID integers, one on each line)</td>
   </tr>
   <tr>
     <td>Count query result</td>
-    <td>/query</td>
+    <td>/count</td>
     <td>col=(collection name)<br/>q=(query in JSON)</td>
     <td>HTTP 200<br/>(one integer, number of documents in query result)</td>
   </tr>
