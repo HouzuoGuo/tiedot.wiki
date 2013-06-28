@@ -59,7 +59,7 @@ All the endpoints below are __synchronized__.
   </tr>
   <tr>
     <td>Scrub collection</td>
-    <td>/drop</td>
+    <td>/scrub</td>
     <td>col=(collection name)</td>
     <td>HTTP 200</td>
   </tr>
