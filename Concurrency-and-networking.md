@@ -2,10 +2,9 @@
 
 ## High level picture: ACID?
 
-Similar to some other popular NoSQL solutions, tiedot does not provide ACID transactions. However:
+Similar to some other popular NoSQL solutions, tiedot does not provide ACID transactions. However, atomic operations are possible within the scope of a single document.
 
-- Atomic operations are possible within the scope of a single document.
-- Durable writes are currently not possible with tiedot, but this feature is planned in the next release.
+tiedot currently does not support durable write (blocking write until synchronized), but this feature is planned in the next release.
 
 ## IO operation synchronization
 
