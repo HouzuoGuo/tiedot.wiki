@@ -74,6 +74,7 @@ tiedot scales reasonably well on SMP machines. Under maximum load, it usually ei
 - [Data structures]
 - [Query processor and index]
 - [Concurrency and networking]
+- [Performance and benchmarks]
 - [Limitations]
 
 ### Version History
