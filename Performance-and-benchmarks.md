@@ -86,12 +86,10 @@ And here are the results collected from multiple benchmark runs:
 
 ## Performance comparison with other NoSQL solutions
 
-Every NoSQL solution has its own advantages and disadvantages, performance comparison may do little help on deciding which one to use.
-
-tiedot is unique in its own way:
+Every NoSQL solution has its own advantages and disadvantages; tiedot is unique in its own way:
 
 - Its design scales very well on SMP (symmetric multi-processing) machines.
 - General usage does not comply with ACID.
 - Scalability is affected by Golang scheduler.
 
-By offering feature simplicity, tiedot performs as well as (and very likely, better than) mainstream NoSQL solutions, but tiedot does not offer some advanced capabilities such as replication and map-reduce (yet), in which case other solutions may be more capable of handling.
+Depending on your usage scenarios: by offering feature simplicity, tiedot performs as well as (and very likely, faster than) mainstream NoSQL solutions, but tiedot does not offer some advanced capabilities such as replication and map-reduce (yet), in which case other solutions may be more capable of handling.
