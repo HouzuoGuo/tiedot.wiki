@@ -1,5 +1,3 @@
-> Check out [tiedot-webcp][] - tiedot control panel, brings tiedot database management to the Web!
-
 <img src="http://golang.org/doc/gopher/frontpage.png" alt="Golang logo" align="right"/>
 
 ### tiedot - Your NoSQL database powered by Golang
