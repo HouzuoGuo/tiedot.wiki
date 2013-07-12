@@ -11,7 +11,7 @@ tiedot is a document database that uses __JSON__ for documents and queries; it c
 - Built with performance and scalability always in mind.
 - Use JSON syntax to build powerful queries.
 - Support both *nix and Windows operating systems.
-- Web control panel [tiedot-webcp][] brings database management to the web and makes them easier!
+- Web control panel [tiedot-webcp][] brings database management to the web and makes it easier!
 
 ### High Performance!
 
