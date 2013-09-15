@@ -1,4 +1,4 @@
-#HTTP API Reference
+#HTTP API V1 Reference
 
 ## General info
 
@@ -9,6 +9,8 @@ All server endpoints support GET/PUT/POST methods. Request parameters may also b
 There are two types of endpoints - synchronized (stop-the-world) and asynchronized. Certain endpoints have to be synchronized in order to ensure safe operation, such as renaming a collection or removing an index.
 
 Server response always contains `Cache-Control: must-revalidate` header.
+
+API V1 is supported by alpha and beta releases.
 
 ## Generic error response
 
