@@ -81,7 +81,7 @@ tiedot scales reasonably well on SMP machines. Under maximum load, it usually ei
 
 ### Version History
 
-See [Change Log] for more details.
+See [Version History] for detailed change logs, known issues, etc.
 
 <table>
 <tr>
@@ -140,7 +140,7 @@ __Why the name "tiedot"?__
 [tutorial]: https://github.com/HouzuoGuo/tiedot/wiki/Tutorial
 [HTTP API V1 reference]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V1-Reference
 [HTTP API V2 reference]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Reference
-[Change Log]: https://github.com/HouzuoGuo/tiedot/wiki/Change-Log
+[Version History]: https://github.com/HouzuoGuo/tiedot/wiki/Version-History
 [Embedded usage]: https://github.com/HouzuoGuo/tiedot/wiki/Embedded-Usage
 [Data structures]: https://github.com/HouzuoGuo/tiedot/wiki/Data-structures
 [Query processor and index]: https://github.com/HouzuoGuo/tiedot/wiki/Query-processor-and-index
