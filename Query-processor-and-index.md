@@ -1,4 +1,4 @@
-## Query processing workflow
+## Query processor workflow
 
     QueryProcessor
       Input:
