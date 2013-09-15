@@ -33,7 +33,7 @@ The synchronization behaviour is controlled by a `RWMutex` - "stop the world" op
 
 ## HTTP service
 
-tiedot HTTP service is powered by HTTP server in standard Golang library `net/http`.
+tiedot HTTP service is powered by HTTP server in standard Golang library `net/http`. The service serves one database instance and listens on all network interfaces for incoming HTTP requests.
 
 The HTTP service:
 
