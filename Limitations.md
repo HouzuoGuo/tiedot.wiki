@@ -1,5 +1,3 @@
-# Limitations
-
 ## General info
 
 Similar to other NoSQL solutions, majority of tiedot IO operations is carried out on memory mapped files, thus general limitations of your operating platform will apply - usually this implies a limited data file size.
