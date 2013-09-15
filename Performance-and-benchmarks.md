@@ -1,5 +1,3 @@
-# Performance and benchmarks
-
 ## When data size < available memory
 
 This is the preferred situation - there is plenty memory available for holding all data files. Operating system does a very good on managing mapped file buffers, swapping rarely happens and there is minimal to no IO on disk. In this situation, tiedot performs like an in-memory database.
