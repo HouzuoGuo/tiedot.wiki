@@ -40,7 +40,7 @@
 
 \* Fast collection scan quickly finds all document IDs, without processing document content.
 
-For more details on query syntax, please refer to HTTP API reference.
+Version 1 query processor (for HTTP API v1) works slightly differently. For more details on query syntax, please refer to HTTP API reference.
 
 ## Hash table index
 
@@ -54,6 +54,8 @@ The value to be indexed is first converted to string by `fmt.Sprint()` and then 
 
 For the paths which you frequently do lookup queries on, setting up index will greatly improve their performance. The query processor avoids collection scan and uses index scan whenever possible.
 
-tiedot does not yet support range queries due to lack of range index support - this will be addressed in the near future.
+tiedot supports a special case of range query - integer range lookup, which is essentially a batch of hash table lookups.
+
+Better range query support will be introduced in later releases with help from another type of index.
 
 [sdbm]: http://www.cse.yorku.ca/~oz/hash.html
