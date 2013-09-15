@@ -1,5 +1,3 @@
-# Concurrency and networking
-
 ## High level picture: ACID?
 
 Similar to some other popular NoSQL solutions, tiedot does not provide ACID transactions. However, atomic operations are possible within the scope of a single document.
