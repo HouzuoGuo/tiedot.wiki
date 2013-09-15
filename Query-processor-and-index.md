@@ -1,5 +1,3 @@
-# Query processor and index
-
 ## Query processing workflow
 
     QueryProcessor
