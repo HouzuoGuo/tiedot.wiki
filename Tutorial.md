@@ -1,4 +1,4 @@
-# Quick Start Guide: tiedot in 10 minutes
+# Quick Start: tiedot in 10 minutes
 
 You will need:
 
