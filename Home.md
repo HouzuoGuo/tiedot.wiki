@@ -139,7 +139,7 @@ __Why the name "tiedot"?__
 
 [tutorial]: https://github.com/HouzuoGuo/tiedot/wiki/Tutorial
 [HTTP API V1 reference]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V1-Reference
-[HTTP API V2 reference]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Refernece
+[HTTP API V2 reference]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Reference
 [Change Log]: https://github.com/HouzuoGuo/tiedot/wiki/Change-Log
 [Embedded usage]: https://github.com/HouzuoGuo/tiedot/wiki/Embedded-Usage
 [Data structures]: https://github.com/HouzuoGuo/tiedot/wiki/Data-structures
