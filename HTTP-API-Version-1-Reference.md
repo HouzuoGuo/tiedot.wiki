@@ -6,7 +6,7 @@ There are two types of endpoints - synchronized (stop-the-world) and asynchroniz
 
 Server response always contains `Cache-Control: must-revalidate` header.
 
-Version 1 API is supported by alpha (and later) releases. [Version 2 API][https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Reference] is now available - it is easier and more efficient, please use version 2 API if possible.
+Version 1 API is supported by alpha (and later) releases. [Version 2 API][] is now available - it is easier and more efficient, please use version 2 API if possible.
 
 ## Generic error response
 
@@ -180,3 +180,5 @@ All the endpoints below are __synchronized__.
     <td>No response<br/>Connection closed</td>
   </tr>
 </table>
+
+[Version 2 API]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Reference
