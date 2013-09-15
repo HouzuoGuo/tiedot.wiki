@@ -1,8 +1,4 @@
-#HTTP API V1 Reference
-
 ## General info
-
-tiedot server serves one database instance and listens on all network interfaces for incoming HTTP requests.
 
 All server endpoints support GET/PUT/POST methods. Request parameters may also be passed via any of those methods.
 
@@ -10,7 +6,7 @@ There are two types of endpoints - synchronized (stop-the-world) and asynchroniz
 
 Server response always contains `Cache-Control: must-revalidate` header.
 
-API V1 is supported by alpha and beta releases.
+Version 1 API is supported by alpha (and later) releases. [Version 2 API][https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Reference] is now available - it is easier and more efficient, please use version 2 API if possible.
 
 ## Generic error response
 
