@@ -174,5 +174,3 @@ All the endpoints below are __synchronized__.
     <td>No response<br/>Connection closed</td>
   </tr>
 </table>
-
-[Version 2 API]: https://github.com/HouzuoGuo/tiedot/wiki/HTTP-API-V2-Reference
