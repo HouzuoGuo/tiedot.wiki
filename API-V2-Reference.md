@@ -4,8 +4,6 @@ API requests may use any of GET/PUT/POST methods.
 
 Server response always contains `Cache-Control: must-revalidate` header. Most responses use `applicaton/json` content type, but there are exceptions.
 
-The V2 API is preferable to use - it is more efficient and simpler compare to V1 API.
-
 ## Generic error response
 
 Server returns HTTP status 400 when:
