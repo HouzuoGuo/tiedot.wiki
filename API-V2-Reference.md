@@ -16,7 +16,7 @@ Server returns HTTP status 400 when:
 
 When internal error occurs, server will log a message and return HTTP status 500.
 
-HTTP 4xx/5xx response will always include a text message (__not JSON__) to help with diagnostics.
+HTTP 4xx/5xx response will always include a text message (not JSON) to help with diagnostics.
 
 ## Collection management
 
