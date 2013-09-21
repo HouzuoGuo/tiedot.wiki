@@ -4,7 +4,7 @@ API requests may use any of GET/PUT/POST methods.
 
 Server response always contains `Cache-Control: must-revalidate` header. Most responses use `applicaton/json` content type, but there are exceptions.
 
-The V1 API is less efficient and query syntax is more complicated, therefore please use [V2 API] whereever possible.
+The V1 API is less efficient and query syntax is more complicated, therefore please use [V2 API] wherever possible.
 
 To start this API server, please pass CLI parameter `-mode=v1`.
 
