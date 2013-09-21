@@ -4,7 +4,7 @@ API requests may use any of GET/PUT/POST methods.
 
 Server response always contains `Cache-Control: must-revalidate` header. Most responses use `applicaton/json` content type, but there are exceptions.
 
-The V1 API is less efficient and query syntax is more complicated, therefore please use V2 API whereever possible.
+The V1 API is less efficient and query syntax is more complicated, therefore please use [V2 API] whereever possible.
 
 ## Generic error response
 
@@ -177,3 +177,5 @@ All query responses return content type `text/plain` instead of `application/jso
     <td>HTTP 200 and an integer number</td>
   </tr>
 </table>
+
+[V2 API]: https://github.com/HouzuoGuo/tiedot/wiki/API-V2-Reference
