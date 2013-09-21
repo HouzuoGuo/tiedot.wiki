@@ -6,6 +6,8 @@ Server response always contains `Cache-Control: must-revalidate` header. Most re
 
 The V1 API is less efficient and query syntax is more complicated, therefore please use [V2 API] whereever possible.
 
+To start this API server, please pass CLI parameter `-mode=v1`.
+
 ## Generic error response
 
 Server returns HTTP status 400 when:
