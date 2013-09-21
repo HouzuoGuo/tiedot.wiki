@@ -86,28 +86,28 @@ See [Version History] for detailed change logs, known issues, etc.
 <tr>
   <th>Branch</th>
   <th>Release Version</th>
-  <th>API Version</th>
+  <th>API Support</th>
   <th>Release Date</th>
   <th>Highlights</th>
 </tr>
 <tr>
   <td>alpha</td>
   <td>Alpha</td>
-  <td>1</td>
+  <td>V1 only</td>
   <td>2013-06-28</td>
   <td>First release</td>
 </tr>
 <tr>
   <td>beta</td>
   <td>Beta</td>
-  <td>1</td>
+  <td>V1 only</td>
   <td>2013-07-12</td>
   <td>Platform support and data durability improvements.</td>
 </tr>
 <tr>
   <td>1.0</td>
   <td>1.0</td>
-  <td>1 and 2</td>
+  <td>V1 and V2</td>
   <td>2013-09-21</td>
   <td>Query performance/syntax, and documentation improvements.</td>
 </tr>
