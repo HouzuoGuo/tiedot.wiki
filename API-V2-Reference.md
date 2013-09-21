@@ -4,6 +4,8 @@ API requests may use any of GET/PUT/POST methods.
 
 Server response always contains `Cache-Control: must-revalidate` header. Most responses use `applicaton/json` content type, but there are exceptions.
 
+To start this API server, please pass CLI parameter `-mode=v2`.
+
 ## Generic error response
 
 Server returns HTTP status 400 when:
