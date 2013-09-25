@@ -2,7 +2,9 @@
 
 Similar to some other popular NoSQL solutions, tiedot does not provide ACID transactions. However, atomic operations are possible within the scope of a single document.
 
-Before Beta release, buffer management was entirely automated and manual "commit" (flush all buffers) was not available. Since Beta release, buffer management is still automated, but manual "commit" APIs are also supported - check out "durableInsert", "durableUpdate" and "durableDelete" - these operations commit all buffers immediately.
+Before Beta release, buffer management was entirely automated and manual "commit" (flush all buffers) was not available.
+
+Since Beta release, buffer management is still automated, but manual "commit" APIs are also supported - check out in `col.go` `durableInsert`, `durableUpdate` `durableDelete` and `Flush` - these operations commit all buffers immediately without waiting for periodic buffer synchronization.
 
 ## IO operation synchronization
 
