@@ -27,7 +27,8 @@ tiedot scales very well on SMP computers. The following performance results are 
   <th>Query</th>
   <th>Update</th>
   <th>Delete</th>
-  <th></th>
+  <th>Mix*</th>
+  <th>Machine Type</th>
 </tr>
 <tr>
   <td>Mobile Intel Core i7 (2nd Gen)</td>
@@ -36,6 +37,7 @@ tiedot scales very well on SMP computers. The following performance results are 
   <td>61k</td>
   <td>58k</td>
   <td>140k</td>
+  <td></td>
   <td>A 3 years old laptop</td>
 </tr>
 <tr>
@@ -45,18 +47,22 @@ tiedot scales very well on SMP computers. The following performance results are 
   <td>53k</td>
   <td>56k</td>
   <td>125k</td>
+  <td>121k</td>
   <td>A 5 years old workstation</td>
 </tr>
 <tr>
   <td>Amazon EC2 c1.medium</td>
   <td>67k</td>
-  <td>123k</td>
+  <td>120k</td>
   <td>29k</td>
-  <td>35k</td>
-  <td>85k</td>
+  <td>32k</td>
+  <td>100k</td>
+  <td>63k</td>
   <td>A medium range instance</td>
 </tr>
 </table>
+
+Mix\* runs simultaneous insert/read/update/delete/query operations of ratio 2:2:1:1:1.
 
 ### References
 
