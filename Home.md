@@ -41,10 +41,10 @@ tiedot scales very well on SMP computers. The following performance results are 
 <tr>
   <td>Desktop Intel Core 2 Duo</td>
   <td>127k</td>
-  <td>251k</td>
-  <td>50k</td>
+  <td>248k</td>
+  <td>53k</td>
   <td>56k</td>
-  <td>131k</td>
+  <td>125k</td>
   <td>A 5 years old workstation</td>
 </tr>
 <tr>
