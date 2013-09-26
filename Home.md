@@ -62,7 +62,7 @@ tiedot scales very well on SMP computers. The following performance results are 
 </tr>
 </table>
 
-Mix\* runs simultaneous insert/read/update/delete/query operations of ratio 2:2:1:1:1.
+Mix\* runs simultaneous insert/read/update/delete/query operations at ratio of 2:2:1:1:1. See [Performance tuning and benchmarks] for more details
 
 ### References
 
