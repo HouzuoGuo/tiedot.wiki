@@ -33,11 +33,11 @@ tiedot scales very well on SMP computers. The following performance results are 
 <tr>
   <td>Mobile Intel Core i7 (2nd Gen)</td>
   <td>168k</td>
-  <td>311k</td>
-  <td>61k</td>
+  <td>300k</td>
+  <td>66k</td>
   <td>58k</td>
-  <td>140k</td>
-  <td></td>
+  <td>138k</td>
+  <td>145k</td>
   <td>A 3 years old laptop</td>
 </tr>
 <tr>
