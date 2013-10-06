@@ -180,7 +180,7 @@ Document ID is the physical location of document, it uniquely identifies documen
     <td>Version number</td>
     <td>/version</td>
     <td>(nil)</td>
-    <td>HTTP 200 and "2" (text/plain)</td>
+    <td>HTTP 200 and "3" (text/plain)</td>
   </tr>
 </table>
 
