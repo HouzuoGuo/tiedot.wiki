@@ -43,11 +43,11 @@ tiedot scales very well on SMP computers. The following performance results are 
 <tr>
   <td>Amazon EC2 c1.medium</td>
   <td>54k</td>
-  <td>113k</td>
+  <td>117k</td>
   <td>29k</td>
-  <td>30k</td>
-  <td>83k</td>
-  <td>63k</td>
+  <td>31k</td>
+  <td>85k</td>
+  <td>65k</td>
   <td>A medium range instance</td>
 </tr>
 </table>
