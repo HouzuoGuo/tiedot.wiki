@@ -75,10 +75,22 @@ HTTP 4xx/5xx response will always include a text message (not JSON) to help with
     <td>HTTP 201 and new document ID (text/plain)</td>
   </tr>
   <tr>
+    <td>Insert a document<br/>(with an auto UID)</td>
+    <td>/insertWithUID</td>
+    <td>Collection name `col` and JSON document string `doc`</td>
+    <td>HTTP 201 and JSON object of new document's ID and UID</td>
+  </tr>
+  <tr>
     <td>Get a document</td>
     <td>/get</td>
     <td>Collection name `col` and document ID `id`</td>
     <td>HTTP 200 and a JSON document</td>
+  </tr>
+  <tr>
+    <td>Get a document by UID</td>
+    <td>/getByUID</td>
+    <td>Collection name `col` and document ID `id`</td>
+    <td>HTTP 200 and a JSON object of document content `doc` and ID</td>
   </tr>
   <tr>
     <td>Update a document</td>
@@ -87,12 +99,32 @@ HTTP 4xx/5xx response will always include a text message (not JSON) to help with
     <td>HTTP 200 and updated document ID (text/plain)</td>
   </tr>
   <tr>
+    <td>Update a document by UID</td>
+    <td>/updateByUID</td>
+    <td>Collection name `col`, document UID `uid` and new JSON document `doc`</td>
+    <td>HTTP 200 and updated document ID (text/plain)</td>
+  </tr>
+  <tr>
+    <td>(Re)assign document UID</td>
+    <td>/reassignUID</td>
+    <td>Collection name `col`, document ID `id`</td>
+    <td>HTTP 200 and JSON object of new document ID and UID</td>
+  </tr>
+  <tr>
     <td>Delete a document</td>
     <td>/delete</td>
     <td>Collection name `col` and document ID `id`</td>
     <td>HTTP 200</td>
   </tr>
+  <tr>
+    <td>Delete a document by UID</td>
+    <td>/deleteByUID</td>
+    <td>Collection name `col` and document UID `uid`</td>
+    <td>HTTP 200</td>
+  </tr>
 </table>
+
+Document ID is the physical location of document, it uniquely identifies document but may change during its life time. UID is another unique identifier, it is persistent and does not change over time.
 
 ## Index management
 
