@@ -31,7 +31,16 @@ tiedot scales very well on SMP computers. The following performance results are 
   <th>Machine Type</th>
 </tr>
 <tr>
-  <td>Mobile Intel Core i7 (2nd Gen)</td>
+  <td>Mobile Intel Core i7 2.8GHZ</td>
+  <td>430k</td>
+  <td>697k</td>
+  <td>152k</td>
+  <td>204k</td>
+  <td>495k</td>
+  <td>375k</td>
+</tr>
+<tr>
+  <td>Mobile Intel Core i7 1.8GHZ</td>
   <td>147k</td>
   <td>290k</td>
   <td>65k</td>
