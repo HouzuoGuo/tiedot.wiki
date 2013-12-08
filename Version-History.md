@@ -11,7 +11,7 @@ Improvements:
 - Structures inside array may now be indexed as well.
 - New HTTP service endpoint to dump database while staying online.
 
-### 1.1 (2013-12-07)
+### 1.1 (2013-11-07)
 
 Bug fix:
 
