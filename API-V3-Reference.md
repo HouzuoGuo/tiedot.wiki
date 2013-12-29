@@ -124,6 +124,12 @@ HTTP 4xx/5xx response will always include a text message (not JSON) to help with
     <td>Collection name `col` and document UID `uid`</td>
     <td>HTTP 200</td>
   </tr>
+  <tr>
+    <td>Flush all database file</td>
+    <td>/flush</td>
+    <td></td>
+    <td>HTTP 200</td>
+  </tr>
 </table>
 
 Document ID is the physical location of document, it uniquely identifies document but may change during its life time. UID is another unique identifier, it is persistent and does not change over time.
