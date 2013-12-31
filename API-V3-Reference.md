@@ -127,7 +127,7 @@ HTTP 4xx/5xx response will always include a text message (not JSON) to help with
   <tr>
     <td>Flush all database file</td>
     <td>/flush</td>
-    <td></td>
+    <td>(nil)/td>
     <td>HTTP 200</td>
   </tr>
 </table>
