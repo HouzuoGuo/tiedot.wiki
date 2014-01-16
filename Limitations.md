@@ -8,10 +8,10 @@ Your operating system may have additional limit on the maximum size of memory ma
 
 ## Document size
 
-Any document may not exceed 32MBytes, which means:
+Any document may not exceed 16MBytes, which means:
 
-- By inserting a document, its size may not exceed 16MBytes.
-- By updating a document, the updated version may not exceed 32MBytes.
+- By inserting a document, its size may not exceed 8MBytes.
+- By updating a document, the updated version may not exceed 16MBytes.
 
 ## Runtime and scalability
 
