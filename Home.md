@@ -34,7 +34,7 @@ tiedot has fault-tolerant data structures that put your data safety *first*, whi
 
 > Did you know? The largest known tiedot deployment powers a personal offline Wikipedia indexing project, it has 5.9 million documents and over 73GB of data.
 
-## Contributions welcome!
+### Contributions welcome!
 
 tiedot is a very small project in the large open source community - it is growing fast thanks to the 500+ stars and watchers, as well as many contributors for their feedback, comments, ideas and code. Your contribution matters a lot!
 
