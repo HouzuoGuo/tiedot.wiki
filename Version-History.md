@@ -1,3 +1,7 @@
+### 2.0 (2014-01-20)
+
+tiedot has been rewritten to bring to you a cleaner code base!
+
 ### 1.2 (2013-12-31)
 
 Bug fix:
