@@ -36,9 +36,7 @@ Every document has a random and practically unique ID that is also the primary i
 
 File has a capacity and may grow beyond the capacity to fit more documents. New documents are inserted to end-of-data position, and they are left room for future updates and size growth.
 
-Updating document usually happens in-place, however if there is not enough room for the updated version, the document has to be deleted and re-inserted.
-
-Deleted documents are marked as deleted.
+Updating document usually happens in-place, however if there is not enough room for the updated version, the document has to be deleted and re-inserted. Deleted documents are marked as deleted.
 
 Document partition is initially 16MB. It grows automatically by 16MB when there is no place left to append more documents.
 
