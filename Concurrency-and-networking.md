@@ -32,9 +32,11 @@ The HTTP service:
 - Unconditionally processes all incoming requests
 - Scalability is affected by `GOMAXPROCS`
 
-See [API reference and embedded usage][https://github.com/HouzuoGuo/tiedot/wiki/API-reference-and-embedded-usage] for documentation HTTP service usage.
+See [API reference and embedded usage] for documentation HTTP service usage.
 
 Once tiedot enters HTTP service mode, it keeps running in foreground until:
 
 - `/shutdown` endpoint is called (gracefully shutdown)
 - Process is stopped/interrupted/killed (not good!)
+
+[API reference and embedded usage]: https://github.com/HouzuoGuo/tiedot/wiki/API-reference-and-embedded-usage
