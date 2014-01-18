@@ -78,7 +78,7 @@ __Why the name "tiedot"?__
 "tiedot" is a Finnish word standing for "data". I enjoy learning (natural and computer) languages, also enjoy listening to music in many languages. "Tiedot" sounds cute, doesn't it?
 
 [Tutorial: tiedot in 10 minutes]: https://github.com/HouzuoGuo/tiedot/wiki/Tutorial
-[API reference and embedded usage]: https://github.com/HouzuoGuo/tiedot/wiki/API-V3-Reference
+[API reference and embedded usage]: https://github.com/HouzuoGuo/tiedot/wiki/API-reference-and-embedded-usage
 [Version History]: https://github.com/HouzuoGuo/tiedot/wiki/Version-History
 [Data structures]: https://github.com/HouzuoGuo/tiedot/wiki/Data-structures
 [Query processor and index]: https://github.com/HouzuoGuo/tiedot/wiki/Query-processor-and-index
