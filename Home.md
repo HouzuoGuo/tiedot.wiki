@@ -6,31 +6,7 @@ Keywords: Golang, go, document database, NoSQL, JSON
 
 tiedot is a document database engine that uses __JSON__ as document notation; it has a powerful query processor that supports advanced set operations; it can be __embedded__ into your program, or run a stand-alone server using __HTTP__ for an API on most *nix and Windows operating systems.
 
-tiedot has fault-tolerant data structures that put your data safety *first*, while considering scalability in design. Here are some sample benchmark results:
-
-(Operations per second)
-<table>
-<tr>
-  <th>Machine Type</th>
-  <th>Processor</th>
-  <th>Insert</th>
-  <th>Read</th>
-  <th>Query</th>
-  <th>Update</th>
-  <th>Delete</th>
-  <th>Mixed workload</th>
-</tr>
-<tr>
-  <td>2013 model MacBook</td>
-  <td>Mobile Intel Core i7 2.8GHZ</td>
-  <td>345,000</td>
-  <td>680,000</td>
-  <td>155,000</td>
-  <td>200,000</td>
-  <td>490,000</td>
-  <td>435,000</td>
-</tr>
-</table>
+tiedot has fault-tolerant data structures that put your data safety *first*, while considering scalability in design.
 
 > Did you know? The largest known tiedot deployment powers a personal offline Wikipedia indexing project, it has 5.9 million documents and over 73GB of data.
 
