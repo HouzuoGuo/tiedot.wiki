@@ -1,6 +1,6 @@
 ### Directory and file structure
 
-<code>
+<pre>
 TiedotDatabase         # Database "TiedotDatabase
 |-- CollectionA            # Collection "CollectionA"
 |   |-- chunk_0                # Partition 0
@@ -28,7 +28,7 @@ TiedotDatabase         # Database "TiedotDatabase
     |   |-- 1
     |   `-- 2
     `-- numchunks
-</code>
+</pre>
 
 ### Data file structure
 
