@@ -4,6 +4,8 @@ I sincerely appreciate the following individuals and organizations for their con
 
 - 2pi
 - Alexandre Stein
+- David Corona
+- Evan Shaw
 - Freiheit.com
 - "IFQ"
 - Nick Prestra
