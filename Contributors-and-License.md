@@ -4,6 +4,7 @@ I sincerely appreciate the following individuals and organizations for their con
 
 - 2pi
 - Alexandre Stein
+- Cristian Echeverria
 - David Corona
 - Evan Shaw
 - Freiheit.com
