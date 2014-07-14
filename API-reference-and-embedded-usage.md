@@ -2,20 +2,18 @@
 
 You may use any HTTP methods (supported by Go HTTP server) to make API requests.
 
-Server response will always `Cache-Control: must-revalidate` header. Most responses return `applicaton/json` content type, but there are exceptions.
+Server response will always have `Cache-Control: must-revalidate` header. Most responses return `applicaton/json` content type, but there are exceptions.
 
-All endpoints are safe for concurrent usage. To start HTTP server, please run tiedot with CLI parameter `-mode=httpd`.
+All endpoints are safe for concurrent usage. To start HTTP server, please run tiedot with CLI parameter `-mode=httpd -dir=<database_directory> -port=<port_number>`.
 
 ## General error response
 
 Server may respond with HTTP status 400 when:
 
-- Required parameter does not have a value (e.g. ID is required but not given).
-- Parameter does not contain correct value data type (e.g. ID should be a number, but letter S is given).
+- A required parameter does not have a value (e.g. ID is required but not given).
+- A parameter does not contain correct value data type (e.g. ID should be a number, but letter S is given).
 
-When internal error occurs, server will respond an error message (plain text) with HTTP status 500; it may also log debugging output in standard output and/or standard error.
-
-HTTP 4xx/5xx response will always include a text message (not JSON) to help with diagnostics.
+When internal error occurs, server will respond with an error message (plain text) and HTTP status 500; it may also log more details in standard output and/or standard error.
 
 ## Collection management
 
@@ -57,12 +55,14 @@ HTTP 4xx/5xx response will always include a text message (not JSON) to help with
     <td>HTTP 200</td>
   </tr>
   <tr>
-    <td>Immediately synchronize all data files</td>
+    <td>Immediately synchronize all data files*</td>
     <td>/sync</td>
     <td>(nil)</td>
     <td>HTTP 200</td>
   </tr>
 </table>
+
+\* All data files are automatically synchronized every 2 seconds.
 
 ## Document management
 
@@ -111,9 +111,9 @@ HTTP 4xx/5xx response will always include a text message (not JSON) to help with
   </tr>
 </table>
 
-\* Document ID is automatically generated and will never change.
+\* Document ID is an automatically generated unique ID. It remains unchanged for the document until the document is deleted.
 
-\** "getpage" divides all documents into roughly equally sized "pages" and return the page of your choice. Use "approxdoccount" to determine total number of pages.
+\** "getpage" divides all documents into roughly equally sized "pages" and return the page of your choice. Use "approxdoccount" to determine total number of pages. The returned documents reflect storage layout and are not ordered.
 
 ## Query
 
@@ -214,13 +214,13 @@ Query string is in JSON; it may consist of operators, query parameters, sub-quer
 
 There are also set operations - intersect, union, difference, complement; the set operations are very fast.
 
-#### Bare strings (with number content)
+#### Bare strings (document IDs)
 
 Bare strings are Document IDs that go directly into query result. For example: `["23101561275236320", "2461300515680780859"]`.
 
 #### Basic operations
 
-Lookup finds documents with specific value in a path: `{"in": [ path ... ], "eq": loookup_value}`.
+Lookup finds documents with a specific value in a path: `{"in": [ path ... ], "eq": loookup_value}`.
 
 For example: `{"in": ["Author", "Name", "First Name"], "eq": "John"}`.
 
@@ -271,4 +271,4 @@ Here is a complicated example: Find all books which were not written by John and
 
 ## Embedded usage
 
-tiedot is designed for ease-of-use in both HTTP API and embedded usage. Embedded usage is demonstrated in `example.go`, see the source comments for details.
+tiedot is designed for ease-of-use in both HTTP API and embedded usage. Embedded usage is demonstrated in `example.go`, see the source code comments for details.
