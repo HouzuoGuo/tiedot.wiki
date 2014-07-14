@@ -22,7 +22,7 @@ Let me know what you think about tiedot, I love to hear from you! Please [Email 
 
 - [Tutorial: tiedot in 10 minutes]
 - [API reference and embedded usage]
-- [Limitations]
+- [Dependencies and limitations]
 
 ... and more
 
@@ -56,7 +56,7 @@ There are several other data structure servers/DB engines written in Go, namely 
 [Query processor and index]: https://github.com/HouzuoGuo/tiedot/wiki/Query-processor-and-index
 [Concurrency and networking]: https://github.com/HouzuoGuo/tiedot/wiki/Concurrency-and-networking
 [Performance tuning and benchmarks]: https://github.com/HouzuoGuo/tiedot/wiki/Performance-tuning-and-benchmarks
-[Limitations]: https://github.com/HouzuoGuo/tiedot/wiki/Limitations
+[Dependencies and limitations]: https://github.com/HouzuoGuo/tiedot/wiki/Dependencies-and-limitations
 [Email me]: mailto:guohouzuo@gmail.com
 [Twitter]: https://twitter.com/hzguo
 [blog]: http://allstarnix.blogspot.com.au
