@@ -34,7 +34,7 @@ The HTTP service:
 - Unconditionally processes all incoming requests
 - Scalability is affected by `GOMAXPROCS`
 
-See [API reference and embedded usage] for documentation HTTP service usage.
+See [API reference and embedded usage] for documentation on HTTP service usage.
 
 Once tiedot enters HTTP service mode, it keeps running in foreground until:
 
