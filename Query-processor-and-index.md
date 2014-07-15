@@ -39,7 +39,7 @@ Here is the comprehensive list of all supported query operations:
   </tr>
 </table>
 
-`limit` is optional.
+`limit` is optional. Sub-query may have arbitrary complexity.
 
 ### Lookup queries
 
