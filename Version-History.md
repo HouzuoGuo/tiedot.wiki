@@ -1,3 +1,19 @@
+### 3.1 (not released yet)
+
+New stable features:
+
+- A beautiful web control panel application runs along with ordinary HTTP API.
+- HTTP and embedded APIs for easily scanning through documents in a large collection.
+
+Improvements:
+
+- Significantly improved startup performance thanks to Smart File Scan.
+- Other improvements in error handling, locking, logging, and embedded usage examples.
+
+Bug fix:
+
+- Fix a bug that may cause inaccurate lookup query result to be returned.
+
 ### 3.0 (2014-05-31)
 
 Bug fix:
