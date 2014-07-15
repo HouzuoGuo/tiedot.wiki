@@ -117,7 +117,7 @@ Looking for young feeds (age between 1 and 3) from "slackware.com":
 
 `{"n": [ .. ]}` means "intersect"; `{"int-from": x, "int-to": y, "in": [ .. ] }` is an integer range lookup.
 
-There is also `count` API to return number of results.
+There is also `/count?col=foo` API to return number of results.
 
 ## Wrap up
 
