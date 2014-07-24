@@ -13,7 +13,7 @@ The second scenario runs all the above operations at the same time, demonstratin
 
 In both scenarios, each benchmark sample document has 5 indexes, and each query looks for 5 keys across 3 indexes. The default benchmark size is 400,000 documents, the size may be changed via CLI parameter `-benchsize=<new_size>`.
 
-On an Intel i7 2.9GHZ mobile CPU, the two benchmarks demonstrate that tiedot can do:
+On an Intel i7 2.9GHZ mobile CPU, the two benchmarks demonstrate that tiedot can consistently achieve:
 
 - 120k inserts per second
 - 420k single-document reads per second
