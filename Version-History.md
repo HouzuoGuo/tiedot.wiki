@@ -1,7 +1,7 @@
 ### 3.2 (2015-02-12)
 
 Bug fix:
-- tiedot performs poorly on certain OS/FS combinations, this is due to the sparse file unintentionally created by Truncate operation, this is now fixed.
+- tiedot performs poorly on certain OS/FS combinations, this is due to the sparse file unintentionally created by Truncate operation, which is now fixed.
 
 New experimental feature:
 - Javascript Web Token can be optionally enabled to hand out token and authorize API calls.
