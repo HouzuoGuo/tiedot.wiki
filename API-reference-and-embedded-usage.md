@@ -222,7 +222,7 @@ An HTTP client acquires JW token by calling `/getjwt` with parameter `user` and 
 
 The database collection `jwt` stores user, password, and access rights information for all users, including "admin". "admin" is a special user not restrained by access rights assignment.
 
-You are free to manipulate collection `jwt` to manipulate users, passwords, and access rights. Each document should look like:
+You are free to manipulate collection `jwt` to manage users, passwords, and access rights. Each document should look like:
 
     {
         "user": "user_name",
