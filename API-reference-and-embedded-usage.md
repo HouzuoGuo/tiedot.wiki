@@ -187,7 +187,7 @@ When internal error occurs, server will respond with an error message (plain tex
 
 ## JWT - Javascript Web Token
 
-Launch tiedot with an HTTP server with JWT will enable mandatory JWT authorization on all API endpoints. The general operation flow is following:
+Launch tiedot HTTP server with JWT will enable mandatory JWT authorization on all API endpoints. The general operation flow is following:
 
 - tiedot HTTP server starts up with JWT enabled.
 - Client calls `/getjwt?user=user_name&pass=password` and then memorize the "Authorization" header from response. This is your JW token containing your access rights. The token is encrypted by tiedot server and can only be decrypted by tiedot server. The token is valid for 72 hours.
