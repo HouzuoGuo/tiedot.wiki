@@ -2,9 +2,13 @@
 
 You may use any HTTP methods (supported by Go HTTP server) to make API requests.
 
-Server response will always have `Cache-Control: must-revalidate` header. Most responses return `applicaton/json` content type, but there are exceptions.
+Server response will always have `Cache-Control: must-revalidate` header. Most responses return `applicaton/json` content type, but there are exceptions. All API endpoints are safe for concurrent usage.
 
-All endpoints are safe for concurrent usage. To start HTTP server, please run tiedot with CLI parameter `-mode=httpd -dir=<database_directory> -port=<port_number>`.
+To start HTTP server without TLS, please run tiedot with CLI parameter `-mode=httpd -dir=<database_directory> -port=<port_number>`; optional parameter "-tlskey=keyfile -tlscrt=crtfile" will enable TLS support.
+
+To require mandatory JWT (Javascript Web Token) authorization on all API calls, run HTTP server with all of the following parameters:
+- `-tlskey=keyfile -tlscrt=crtfile` Use TLS to protect JWT traffic.
+- `-jwtprivatekey=keyfile2 -jwtpubkey=pubkey` Use the specified key-pair to encrypt and decrypt JW tokens.
 
 ## General error response
 
