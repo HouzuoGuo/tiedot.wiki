@@ -119,30 +119,7 @@ When internal error occurs, server will respond with an error message (plain tex
 
 \* Document ID is an automatically generated unique ID. It remains unchanged for the document until the document is deleted.
 
-\** "getpage" divides all documents into "pages" each with roughly identical number of documents. To calculate total number of pages, first decide how many documents you would like to see in a page, then calculate `"approxdoccount" / DOCS_PER_PAGE`. The documents in HTTP response reflect storage layout and are not ordered.
-
-## Query
-
-<table>
-  <tr>
-    <th>Function</th>
-    <th>URL</th>
-    <th>Parameters</th>
-    <th>Normal response</th>
-  </tr>
-  <tr>
-    <td>Execute query and return documents</td>
-    <td>/query</td>
-    <td>Collection `col` and query string `q`</td>
-    <td>HTTP 200 and result document IDs and content</td>
-  </tr>
-  <tr>
-    <td>Execute query and count results</td>
-    <td>/count</td>
-    <td>Collection `col` and query string `q`</td>
-    <td>HTTP 200 and an integer number</td>
-  </tr>
-</table>
+\** "getpage" divides all documents roughly equally large "pages". It is useful for doing collection scan. To calculate total number of pages, first decide how many documents you would like to see in a page, then calculate `"approxdoccount" / DOCS_PER_PAGE`. The documents in HTTP response reflect storage layout and are not ordered.
 
 ## Index management
 
@@ -205,6 +182,29 @@ When internal error occurs, server will respond with an error message (plain tex
     <td>/version</td>
     <td>(nil)</td>
     <td>HTTP 200 and "5"</td>
+  </tr>
+</table>
+
+## Query
+
+<table>
+  <tr>
+    <th>Function</th>
+    <th>URL</th>
+    <th>Parameters</th>
+    <th>Normal response</th>
+  </tr>
+  <tr>
+    <td>Execute query and return documents</td>
+    <td>/query</td>
+    <td>Collection `col` and query string `q`</td>
+    <td>HTTP 200 and result document IDs and content</td>
+  </tr>
+  <tr>
+    <td>Execute query and count results</td>
+    <td>/count</td>
+    <td>Collection `col` and query string `q`</td>
+    <td>HTTP 200 and an integer number</td>
   </tr>
 </table>
 
