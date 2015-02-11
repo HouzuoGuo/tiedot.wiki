@@ -216,7 +216,7 @@ Launch tiedot HTTP server with JWT will enable mandatory JWT authorization on al
 
 ### User and access rights management in JWT
 
-An HTTP client acquires JW token by calling `/getjwt` with parameter `user` and `pass`. Upon enabling JWT for the first time on a database, the default user "admin" (no password) is created, and the following message will be shown during tiedot startup:
+An HTTP client acquires JW token by calling `/getjwt` with parameter `user` and `pass`. Upon enabling JWT for the first time on a database, the default user "admin" with empty password is created, and the following message will be shown during tiedot startup:
 
     JWT: successfully initialized DB for JWT features. The default user 'admin' has been created.
 
