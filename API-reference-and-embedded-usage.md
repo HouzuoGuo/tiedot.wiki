@@ -181,9 +181,68 @@ When internal error occurs, server will respond with an error message (plain tex
     <td>Version number</td>
     <td>/version</td>
     <td>(nil)</td>
-    <td>HTTP 200 and "5"</td>
+    <td>HTTP 200 and "6"</td>
   </tr>
 </table>
+
+## JWT - Javascript Web Token
+
+Launch tiedot with an HTTP server with JWT will enable mandatory JWT authorization on all API endpoints. The general operation flow is following:
+
+- tiedot HTTP server starts up with JWT enabled.
+- Client calls `/getjwt?user=user_name&pass=password` and then memorize the "Authorization" header from response. This is your JW token containing your access rights. The token is encrypted by tiedot server and can only be decrypted by tiedot server. The token is valid for 72 hours.
+- Client makes subsequent API calls to JWT-enabled HTTP endpoints, with an additional Authorization header (the return value of `getjwt`) in each request.
+
+<table>
+  <tr>
+    <th>Function</th>
+    <th>URL</th>
+    <th>Parameters</th>
+    <th>Normal response</th>
+  </tr>
+  <tr>
+    <td>Acquire a new token</td>
+    <td>/getjwt</td>
+    <td>User name `user` and password `pass</td>
+    <td>HTTP 200 and the new token is in Authorization header</td>
+  </tr>
+  <tr>
+    <td>Check a token's validity</td>
+    <td>/checkjwt</td>
+    <td>Token in request Authorization header</td>
+    <td>HTTP 200</td>
+  </tr>
+</table>
+
+### User and access rights management in JWT
+
+An HTTP client acquires JW token by calling `/getjwt` with parameter `user` and `pass`. Upon enabling JWT for the first time on a database, the default user "admin" (no password) is created, and the following message will be shown during tiedot startup:
+
+    JWT: successfully initialized DB for JWT features. The default user 'admin' has been created.
+
+The database collection `jwt` stores user, password, and access rights information for all users, including "admin". "admin" is a special user not restrained by access rights assignment.
+
+You are free to manipulate collection `jwt` to manipulate users, passwords, and access rights. Each document should look like:
+
+    {
+        "user": "user_name",
+        "pass": "password_plain_text",
+        "endpoints": [
+            "create",
+            "drop",
+            "insert",
+            "query",
+            "update",
+            "other_api_endpoint_names..."
+        ],
+        "collections: [
+            "collection_name_A",
+            "collection_name_B",
+            "other_collection_names..."
+        ]
+    }
+
+Password is in plain-text, you are free to use a randomly generated password, or a hashed password in an algorithm of your choice.
 
 ## Query
 
