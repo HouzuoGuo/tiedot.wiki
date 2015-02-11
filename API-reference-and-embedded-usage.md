@@ -4,11 +4,13 @@ You may use any HTTP methods (supported by Go HTTP server) to make API requests.
 
 Server response will always have `Cache-Control: must-revalidate` header. Most responses return `applicaton/json` content type, but there are exceptions. All API endpoints are safe for concurrent usage.
 
-To start HTTP server without TLS, please run tiedot with CLI parameter `-mode=httpd -dir=<database_directory> -port=<port_number>`; optional parameter "-tlskey=keyfile -tlscrt=crtfile" will enable TLS support.
+To start HTTP server, run tiedot with CLI parameters: `-mode=httpd -dir=path_to_db_directory -port=port_number`
 
-To require mandatory JWT (Javascript Web Token) authorization on all API calls, run HTTP server with all of the following parameters:
-- `-tlskey=keyfile -tlscrt=crtfile` Use TLS to protect JWT traffic.
-- `-jwtprivatekey=keyfile2 -jwtpubkey=pubkey` Use the specified key-pair to encrypt and decrypt JW tokens.
+To enable HTTPS and disable HTTP, add additional parameters: `-tlskey=keyfile -tlscrt=crtfile`.
+
+To enable mandatory JWT (Javascript Web Token) authorization on all API calls, add additional parameters: `-jwtprivatekey=keyfile2 -jwtpubkey=pubkeyfile`.
+
+The "rsa-test" key-pair in tiedot source code is for testing purpose only, please refrain from using it to start HTTPS server or to enable JWT.
 
 ## General error response
 
@@ -117,7 +119,7 @@ When internal error occurs, server will respond with an error message (plain tex
 
 \* Document ID is an automatically generated unique ID. It remains unchanged for the document until the document is deleted.
 
-\** "getpage" divides all documents into roughly equally sized "pages" and return the page of your choice. Use "approxdoccount" to determine total number of pages. The returned documents reflect storage layout and are not ordered.
+\** "getpage" divides all documents into "pages" each with roughly identical number of documents. To calculate total number of pages, first decide how many documents you would like to see in a page, then calculate `"approxdoccount" / DOCS_PER_PAGE`. The documents in HTTP response reflect storage layout and are not ordered.
 
 ## Query
 
