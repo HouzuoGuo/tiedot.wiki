@@ -1,9 +1,3 @@
-## Project dependency
-
-tiedot has only one external package dependency, which is [go.rice], used by HTTP server for serving static assets in web control panel application. You need both git and mercurial (due to go.rice dependency) to build tiedot.
-
-If you wish to remove all (well, the only) external dependencies, simply follow the instructions in `webcp/webcp.go`. You will lose the web control panel app by doing so.
-
 ## Hardware platform limit
 
 By default, tiedot does not compile on 32-bit systems due to:
