@@ -3,6 +3,7 @@
 I sincerely appreciate the following individuals and organizations for their contribution to the tiedot project (in numeric-alphabetical order):
 
 - 2pi
+- Adrian Lanzafame
 - Alexandre Stein
 - Bryce Nyeggen
 - Cristian Echeverria
