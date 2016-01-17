@@ -28,6 +28,8 @@ And thanks everyone (and You) for watching/starring/forking and evaluating tiedo
 
 ## License
 
+tiedot uses 2-clause-BSD license:
+
 <pre>
 Copyright (c) 2016, Contributors and Howard Guo
 All rights reserved.
