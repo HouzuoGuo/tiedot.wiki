@@ -43,7 +43,7 @@ Here is the comprehensive list of all supported query operations:
 
 ### Query example
 
-The following example demonstrate how to query on the basis of a native array and a JSON-string:
+The following example demonstrates how to query on the basis of a native array and a JSON-string:
 
 ```
 // Instantiate database
