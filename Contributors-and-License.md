@@ -23,6 +23,8 @@ I sincerely appreciate the following individuals and organizations for their con
 - Osman Bineev
 - Ross Albertson
 - Stefan Richter
+- Suhail Abood
+- tjackiw
 - Thiago Jackiw
 - Tom D
 - Xin Wang "TonyW"
