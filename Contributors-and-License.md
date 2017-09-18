@@ -24,6 +24,7 @@ I sincerely appreciate the following individuals and organizations for their con
 - Pedro Rodriguez
 - Ross Albertson
 - Stefan Richter
+- StephenMiracle
 - Suhail Abood
 - tjackiw
 - Thiago Jackiw
