@@ -3,12 +3,14 @@
 I sincerely appreciate the following individuals and organizations for their contribution to the tiedot project (in numeric-alphabetical order):
 
 - 2pi
+- agoalofalife
 - Adrian Lanzafame
 - Alexandre Stein
 - Allendar
 - arch3y
 - Bryce Nyeggen
 - Cristian Echeverria
+- d1ngd0
 - David Corona
 - dchapes
 - Evan Shaw
@@ -17,6 +19,7 @@ I sincerely appreciate the following individuals and organizations for their con
 - "IFQ"
 - Komosa
 - Mauro Toffanin
+- ng0
 - Nick Prestra
 - NoahShen
 - Omeid
